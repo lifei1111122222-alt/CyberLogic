@@ -1,0 +1,12 @@
+pandas
+numpy
+openpyxl
+duckdb
+scikit-learn
+scipy
+matplotlib
+torch
+pyarrow
+tabulate
+psutil
+pymupdf
